@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+duplicates_report.csv
+new_parts_approved.csv

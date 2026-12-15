@@ -1,0 +1,43 @@
+part_number,description,category,material,finish,revision,mass_kg,supplier,project,status
+MP-10001,Hex bolt M8 x 30 zinc plated grade 8.8,Fastener,Steel,Zinc plated,B,0.017,Bolt World,Conveyor CV-200,Released
+MP-10002,BOLT HEX M8X30 ZP 8.8,Fastener,Steel,Zinc plated,A,0.017,Fastenco,Packaging Line PL-3,Released
+MP-10003,Hex bolt M10 x 40 stainless A2-70,Fastener,Stainless Steel 304,None,A,0.031,Bolt World,Mixer MX-50,Released
+MP-10004,Socket head cap screw M6 x 20 black oxide,Fastener,Alloy Steel,Black oxide,A,0.007,Fastenco,Conveyor CV-200,Released
+MP-10005,SHCS M6x20 BLK OX 12.9,Fastener,Alloy Steel,Black oxide,C,0.007,Bolt World,Robot Cell RC-1,Released
+MP-10006,Flat washer M8 zinc plated,Fastener,Steel,Zinc plated,A,0.002,Fastenco,Conveyor CV-200,Released
+MP-10007,Nyloc nut M8 zinc plated,Fastener,Steel,Zinc plated,A,0.005,Fastenco,Packaging Line PL-3,Released
+MP-20001,Deep groove ball bearing 6204-2RS 20mm bore,Bearing,Chrome Steel,None,A,0.106,SKF,Conveyor CV-200,Released
+MP-20002,BEARING 6204 2RS SEALED 20X47X14,Bearing,Chrome Steel,None,B,0.106,BearingCo,Mixer MX-50,Released
+MP-20003,Pillow block bearing UCP205 25mm shaft,Bearing,Cast Iron,Painted,A,0.820,BearingCo,Conveyor CV-200,Released
+MP-20004,Flanged bearing unit UCF206 30mm,Bearing,Cast Iron,Painted,A,1.100,SKF,Mixer MX-50,Released
+MP-20005,Linear bearing LM20UU 20mm,Bearing,Chrome Steel,None,A,0.087,MotionParts,Robot Cell RC-1,In Work
+MP-30001,Drive shaft 25mm dia x 600mm keyed both ends,Shaft,Steel 1045,Black oxide,C,2.310,In-house,Conveyor CV-200,Released
+MP-30002,Shaft 25 dia 600 long keyway each end,Shaft,Steel 1045,Black oxide,A,2.310,In-house,Packaging Line PL-3,Released
+MP-30003,Idler shaft 20mm dia x 450mm,Shaft,Steel 1045,Zinc plated,B,1.110,In-house,Conveyor CV-200,Released
+MP-30004,Agitator shaft 40mm dia x 1200mm stainless,Shaft,Stainless Steel 316,Passivated,D,11.840,In-house,Mixer MX-50,Released
+MP-40001,Motor mounting bracket 6mm mild steel laser cut,Bracket,Mild Steel,Powder coat,B,1.450,LaserCut Pty Ltd,Conveyor CV-200,Released
+MP-40002,Bracket motor mount 6mm MS laser cut powdercoated,Bracket,Mild Steel,Powder coat,A,1.460,LaserCut Pty Ltd,Packaging Line PL-3,Released
+MP-40003,Sensor mounting bracket 2mm aluminium,Bracket,Aluminium 5052,Anodised,A,0.120,LaserCut Pty Ltd,Robot Cell RC-1,Released
+MP-40004,Guard support bracket 3mm stainless,Bracket,Stainless Steel 304,Brushed,B,0.380,SheetWorks,Mixer MX-50,Released
+MP-40005,Angle bracket 50x50x5 galvanised,Bracket,Mild Steel,Hot dip galvanised,A,0.410,SheetWorks,Conveyor CV-200,Released
+MP-50001,Conveyor side frame 3m long 4mm folded,Frame,Mild Steel,Powder coat,C,38.500,SheetWorks,Conveyor CV-200,Released
+MP-50002,Base frame welded RHS 75x50 for mixer,Frame,Mild Steel,Painted,B,64.200,In-house,Mixer MX-50,Released
+MP-50003,Robot pedestal welded plate 20mm,Frame,Mild Steel,Painted,A,92.000,In-house,Robot Cell RC-1,In Work
+MP-60001,Drive pulley 200mm dia crowned lagged,Power Transmission,Mild Steel,Rubber lagged,B,9.800,BeltTech,Conveyor CV-200,Released
+MP-60002,Sprocket 08B 19 teeth 25mm bore,Power Transmission,Steel,Black oxide,A,0.420,MotionParts,Packaging Line PL-3,Released
+MP-60003,Timing pulley HTD 5M 30 teeth 15mm wide,Power Transmission,Aluminium 6061,Anodised,A,0.150,MotionParts,Robot Cell RC-1,Released
+MP-60004,Flexible jaw coupling L-100 25-25mm,Power Transmission,Cast Iron,None,A,0.680,MotionParts,Conveyor CV-200,Released
+MP-60005,COUPLING JAW L100 25MM BORES,Power Transmission,Cast Iron,None,A,0.680,BeltTech,Mixer MX-50,Released
+MP-70001,Gearmotor 0.75kW 415V 50Hz ratio 20:1,Motor,Various,Painted,A,18.000,SEW,Conveyor CV-200,Released
+MP-70002,Servo motor 400W 3000rpm with brake,Motor,Various,None,A,1.900,Siemens,Robot Cell RC-1,Released
+MP-70003,Gearmotor 2.2kW 415V helical 30:1,Motor,Various,Painted,B,42.000,SEW,Mixer MX-50,Released
+MP-80001,Guard panel mesh 1000x800 powder coated yellow,Guarding,Mild Steel,Powder coat,A,6.200,SheetWorks,Robot Cell RC-1,Released
+MP-80002,Polycarbonate window 6mm 500x400,Guarding,Polycarbonate,None,A,1.440,PlastiCut,Mixer MX-50,Released
+MP-80003,Mesh guard panel 1000 x 800 yellow powdercoat,Guarding,Mild Steel,Powder coat,B,6.200,LaserCut Pty Ltd,Conveyor CV-200,Released
+MP-90001,O-ring 50 x 3 Nitrile 70 shore,Seal,Nitrile,None,A,0.001,SealPro,Mixer MX-50,Released
+MP-90002,Lip seal 40x62x8 Viton,Seal,Viton,None,A,0.020,SealPro,Mixer MX-50,Released
+MP-90003,Mechanical seal 40mm shaft stainless/carbon,Seal,Various,None,C,0.350,SealPro,Mixer MX-50,Released
+MP-90004,ORING 50X3 NBR70,Seal,Nitrile,None,A,0.001,Hydraulink,Packaging Line PL-3,Obsolete
+MP-95001,Inductive proximity sensor M18 PNP NO,Electrical,Various,None,A,0.090,Sick,Conveyor CV-200,Released
+MP-95002,Photoelectric sensor diffuse 24VDC M12 connector,Electrical,Various,None,A,0.060,Sick,Packaging Line PL-3,Released
+MP-95003,Emergency stop pushbutton 40mm red twist release,Electrical,Various,None,A,0.110,Schneider,Robot Cell RC-1,Released

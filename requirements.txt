@@ -1,0 +1,4 @@
+openai>=1.55
+azure-search-documents>=11.6.0
+azure-identity>=1.19
+python-dotenv>=1.0
