@@ -12,6 +12,25 @@ A portfolio project that applies generative AI to a real engineering-data proble
 
 > All data in `data/` is fictional sample data. Never use employer or client data in a personal project.
 
+## Results (first evaluation)
+
+The fictional parts list contains 7 known duplicate pairs written in different styles (for example `Hex bolt M8 x 30 zinc plated grade 8.8` vs `BOLT HEX M8X30 ZP 8.8`).
+
+| Measure | Result |
+|---|---|
+| Duplicate pairs suggested (similarity ≥ 0.85) | 6 |
+| Correct suggestions (precision) | **5 of 6** |
+| Known duplicates found (recall) | **5 of 7** |
+| False match | Two gearmotors with different ratings (0.75 kW 20:1 vs 2.2 kW 30:1): similar wording, different parts |
+| Missed | 6204 bearing (two descriptions) and 50×3 nitrile O-ring (one record already obsolete) |
+
+Copilot Q&A, *"Which fastener should I use on a washdown mixer?"*: recommended stainless A2-70 and the existing part MP-10003, warned against black-oxide socket head cap screws in washdown zones, and cited the design standard. Gap found: it named MP-10003 without citing it in brackets.
+
+**What I learned and what's next**
+- Embeddings compare *meaning*, not *specifications*. Next version: AI similarity to find candidates, then **rule checks on key attributes** (kW, ratio, size, thread, bore) to reject false matches.
+- Every merge stays with an engineer: `duplicates_report.csv` has a `reviewer_decision` column.
+- Tighten the answer prompt so every part it recommends is cited, and build a 15-question test set to measure groundedness and accuracy.
+
 ---
 
 ## Setup (about 1 hour the first time)
@@ -55,6 +74,7 @@ Fill in the endpoints and deployment names.
 
 ### 5. Run it
 ```bash
+python src/00_check_setup.py      # checks .env and tests each Azure connection
 python src/01_build_index.py
 python src/02_search_parts.py "bearing for a 25mm shaft"
 python src/03_find_duplicates.py --threshold 0.85
